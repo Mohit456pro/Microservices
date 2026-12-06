@@ -45,10 +45,6 @@ Microservices/
    docker compose ps
    ```
 
-4. To stop and remove the containers and network when finished:
-   ```bash
-   docker compose down
-   ```
 
 ## Testing Each Service
 
@@ -77,36 +73,9 @@ Microservices/
   ```bash
   curl http://localhost:3002/health
   ```
-- **Create an Order:**
-  ```bash
-  curl -X POST http://localhost:3002/orders \
-    -H "Content-Type: application/json" \
-    -d '{"userId": 1, "productId": 2}'
-  ```
-- **List Orders:**
-  ```bash
-  curl http://localhost:3002/orders
-  ```
 
-## Troubleshooting Tips
 
-- **Port already in use (`3000`, `3001`, or `3002`):**
-  Stop any local Node.js process or container using that port, or update the host-side port mapping in `docker-compose.yml` (e.g., `"3010:3000"`).
-- **Docker daemon is not running:**
-  Ensure Docker Desktop is started before running `docker compose up`.
-- **Changes not reflected after editing files:**
-  Rebuild the images using:
-  ```bash
-  docker compose up -d --build
-  ```
-- **Inspecting service logs:**
-  ```bash
-  docker compose logs -f
-  ```
-  Or for a specific service:
-  ```bash
-  docker compose logs -f order-service
-  ```
+
 
 ## Screenshots
 
