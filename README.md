@@ -110,4 +110,14 @@ Microservices/
 
 ## Screenshots
 
-*(Add screenshots of `docker compose ps`, Docker Desktop, and endpoint responses here before final submission.)*
+### Docker Compose Build & Startup
+![Docker Compose Build](screenshots/docker-compose-build.png)
+
+### User Service (`http://localhost:3000/users`)
+![User Service](screenshots/user-service-users.png)
+
+### Product Service (`http://localhost:3001/products`)
+![Product Service](screenshots/product-service-products.png)
+
+### Order Service (`http://localhost:3002/health`)
+![Order Service Health](screenshots/order-service-health.png)
